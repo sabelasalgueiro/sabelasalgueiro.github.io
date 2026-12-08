@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>¡Gracias! Revisa tu correo · Sabela Salgueiro</title>
+<meta name="theme-color" content="#193C78">
+<style>
+@font-face{font-family:'Ivy Presto Display';src:url(../fonts/ivy-presto-display-light.woff) format('woff');font-weight:300 400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cocomat Pro';src:url(../fonts/cocomat-pro-regular.woff) format('woff');font-weight:100 500;font-style:normal;font-display:swap;ascent-override:100.6%;descent-override:26.4%;line-gap-override:0%}
+@font-face{font-family:'Cocomat Pro';src:url(../fonts/cocomat-pro-bold.woff) format('woff');font-weight:600 900;font-style:normal;font-display:swap;ascent-override:100.6%;descent-override:26.4%;line-gap-override:0%}
+:root{
+  --gris:#EFF0EF; --blanco:#FFFFFF;
+  --azul:#193C78; --azul-suave:#83B1CF; --azul-claro:#C7DCEA;
+  --terra:#D59471; --terra-int:#B04526;
+  --texto:#193C78; --texto-suave:rgba(25,60,120,.74); --linea:rgba(25,60,120,.16);
+  --serif:'Ivy Presto Display',Georgia,'Times New Roman',serif;
+  --sans:'Cocomat Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ancho:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-weight:400;color:var(--texto);background:var(--blanco);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.envoltorio{max-width:var(--ancho);margin:0 auto;padding:0 28px}
+section{padding:104px 0}
+.saltar{position:absolute;left:-999px;top:8px;background:var(--azul);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.saltar:focus{left:12px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-int);margin-bottom:18px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em;color:var(--azul)}
+h1{font-size:clamp(44px,6vw,76px);line-height:1}
+h2{font-size:clamp(34px,4.6vw,56px);max-width:860px}
+h1 i,h2 i{color:var(--terra-int)}
+h3{font-size:28px;line-height:1.12}
+.entrada{font-size:19px;color:var(--texto-suave);max-width:640px;margin-top:24px}
+b,strong{font-weight:700}
+.cta{display:inline-flex;align-items:center;gap:.5em;background:var(--terra-int);color:#fff;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:.02em;border-radius:99px;padding:15px 28px;transition:background .2s,color .2s,transform .2s}
+.cta:hover,.cta:focus-visible{background:var(--azul);transform:translateY(-1px)}
+.cta:focus-visible,a:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.oscura{background:var(--azul);color:#fff}
+.oscura h1,.oscura h2,.oscura h3{color:#fff}
+.oscura h1 i,.oscura h2 i{color:var(--terra)}
+.oscura .eyebrow{color:var(--terra)}
+.oscura .entrada{color:var(--azul-claro)}
+.oscura .cta{background:var(--terra);color:var(--azul)}
+.oscura .cta:hover,.oscura .cta:focus-visible{background:#fff;color:var(--azul)}
+.gris{background:var(--gris)}
+.enlace{font-weight:700;color:var(--terra-int);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em}
+.oscura .enlace{color:#fff;text-decoration-color:var(--terra)}
+
+.barra{position:sticky;top:0;z-index:50;background:rgba(25,60,120,.97);color:#fff}
+.barra .envoltorio{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.marca{text-decoration:none;font-family:var(--serif);font-size:24px;line-height:1;color:#fff}
+.marca small{display:block;font-family:var(--sans);font-weight:700;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--azul-suave);margin-top:4px;white-space:nowrap}
+.barra nav{display:flex;align-items:center;gap:28px}
+.barra nav a:not(.cta){text-decoration:none;font-size:15px;color:var(--azul-claro)}
+.barra nav a:not(.cta):hover{color:#fff}
+.barra .cta{padding:10px 20px;font-size:14px;white-space:nowrap}
+
+.pie{background:var(--azul);padding:30px 0 36px;font-size:14px;color:var(--azul-suave)}
+.pie .envoltorio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+.pie nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.pie a{color:var(--azul-claro);text-decoration:none}
+.pie a:hover{color:#fff;text-decoration:underline}
+
+@media (max-width:980px){
+  section{padding:80px 0}
+  .barra nav a:not(.cta){display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .envoltorio{padding:0 20px}
+  section{padding:64px 0}
+  .barra .envoltorio{height:64px}
+  .marca{font-size:20px}.marca small{font-size:8.5px;letter-spacing:.14em}
+  .barra .cta{padding:8px 13px;font-size:12.5px}
+  .entrada{font-size:17px}
+  h3{font-size:25px}
+  .pie .envoltorio{flex-direction:column}
+}
+@media (max-width:430px){.marca small{display:none}.marca{font-size:19px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.gracias{padding:96px 0 112px;min-height:calc(100vh - 72px - 90px)}
+.gracias .envoltorio{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center}
+.gracias .portada-manual{width:100%;max-width:380px;height:auto;border-radius:18px}
+.revisa{list-style:none;display:grid;gap:12px;margin-top:30px}
+.revisa li{display:grid;grid-template-columns:22px 1fr;align-items:baseline}
+.revisa li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--terra-int)}
+.ayuda{font-size:15px;color:var(--texto-suave);margin-top:22px}
+.ayuda a{color:var(--terra-int);font-weight:700}
+.siguiente{margin-top:48px;padding-top:32px;border-top:1px solid var(--linea)}
+.siguiente h2{font-size:clamp(28px,3vw,38px)}
+.siguiente p{color:var(--texto-suave);margin-top:14px;max-width:560px}
+.siguiente .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:26px}
+@media (max-width:980px){.gracias .envoltorio{grid-template-columns:1fr;gap:44px}.gracias .portada-manual{max-width:320px}}
+@media (max-width:640px){.gracias{padding:56px 0 72px}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra">
+  <div class="envoltorio">
+    <a class="marca" href="../index.html">Sabela Salgueiro<small>Educación Sexual Integral</small></a>
+    <nav aria-label="Principal">
+      <a href="../index.html#servicios">Talleres</a>
+      <a href="../index.html#sobre-mi">Sobre mí</a>
+      <a class="cta" href="https://forms.gle/byZRSJutJS299XZA6" target="_blank" rel="noopener noreferrer">Solicita tu propuesta</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="gracias gris">
+  <div class="envoltorio">
+    <div>
+      <p class="eyebrow">¡Listo!</p>
+      <h1>Gracias. El manual ya va <i>camino de tu correo</i></h1>
+      <p class="entrada">En unos minutos recibirás un email con el enlace para descargar «Xogando limpo no amor».</p>
+      <ul class="revisa">
+        <li><span>Si no lo ves en la bandeja de entrada, mira en <b>spam</b> o <b>correo no deseado</b>.</span></li>
+        <li><span>Si usas Gmail, revisa también la pestaña <b>Promociones</b>.</span></li>
+      </ul>
+      <p class="ayuda">¿Pasaron 15 minutos y no llegó? Escríbeme a <a href="mailto:info@sabelasalgueiro.com">info@sabelasalgueiro.com</a> y te lo envío yo.</p>
+
+      <div class="siguiente">
+        <h2>¿Quieres trabajarlo <i>en el aula conmigo?</i></h2>
+        <p>Diseño talleres de Educación Sexual Integral para centros educativos, concellos y universidades de Galicia. Cuéntame qué necesita tu grupo y te preparo la propuesta en menos de una semana.</p>
+        <div class="acciones">
+          <a class="cta" href="https://forms.gle/byZRSJutJS299XZA6" target="_blank" rel="noopener noreferrer">Solicita tu propuesta →</a>
+          <a class="enlace" href="../index.html#servicios">Ver los talleres</a>
+        </div>
+      </div>
+    </div>
+    <img class="portada-manual" src="../img/xogando-limpo-no-amor.jpg" alt="Sabela Salgueiro sosteniendo el manual Xogando limpo no amor" width="927" height="937" decoding="async">
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="envoltorio">
+    <span>© 2026 Sabela Salgueiro · Educación Sexual Integral · Galicia</span>
+    <nav aria-label="Legal">
+      <a href="../aviso-legal.html">Aviso legal</a>
+      <a href="../privacidad.html">Política de privacidad</a>
+      <a href="../cookies.html">Política de cookies</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
